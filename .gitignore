@@ -66,6 +66,9 @@ docs/planning/SESSION-*.md
 docs/DEVELOPMENT_PHILOSOPHY.md
 docs/history/
 
+# Keep the licensed Horos PDFs out of the public site and desktop builds
+/docs/planning/reference-guides/horos-user-guide/
+
 # Research/process artifacts kept locally but not committed by default
 docs/planning/archive/research-exhaust/
 docs/planning/archive/screenshots/
