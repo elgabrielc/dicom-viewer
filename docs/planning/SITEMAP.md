@@ -117,7 +117,6 @@ asks to preserve the research process itself.
 
 | Path | Description |
 |------|-------------|
-| `reference-guides/horos-user-guide/` | Horos user guide (PDF, chunked) |
 | `reference-guides/nilread-user-guide/` | NilRead user guide (PDF, chunked) |
 | `reference-guides/ambra-*.pdf` | Ambra user guide, EnvRad guide, CIMAR guide, Johns Hopkins guide |
 | `reference-guides/Interactive in-browser cinematic volume rendering...` | Academic paper on browser-based volume rendering |
